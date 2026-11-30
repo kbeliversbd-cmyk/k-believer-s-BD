@@ -14,33 +14,33 @@
                 <img src="logo.png" alt="K-Believer's BD Logo" class="w-24 h-24 rounded-full object-cover border-2 border-pink-500 shadow-sm" onerror="this.style.display='none'">
             </div>
             <h1 class="text-3xl font-bold text-pink-600">K-Believer's BD</h1>
-            <p class="text-xs text-slate-500 italic mt-0.5">(Best Skin Care & Fashion For You)</p>
-            <p class="text-sm text-slate-600 mt-1">Direct from South Korea to Bangladesh 🇰🇷 ➡️ 🇧🇩</p>
-            
+            <p class="text-xs text-slate-500 italic mt-0.5">(Best Skin Care &amp; Fashion For You)</p>
+            <p class="text-sm text-slate-600 mt-1">Direct from South Korea to Bangladesh &#127472;&#127479; &#10145;&#65039; &#127463;&#127465;</p>
+
             <!-- Store Image Badges -->
             <div class="flex flex-wrap justify-center items-center gap-3 mt-4">
-                <div class="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-full shadow-xs">
+                <div class="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-full shadow-sm">
                     <img src="oliveyoung.png" alt="Olive Young" class="w-5 h-5 rounded-full object-cover" onerror="this.style.display='none'">
                     <span class="text-xs font-semibold text-slate-700">Olive Young</span>
                 </div>
-                <div class="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-full shadow-xs">
+                <div class="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-full shadow-sm">
                     <img src="musinsa.png" alt="Musinsa" class="w-5 h-5 rounded-full object-cover" onerror="this.style.display='none'">
                     <span class="text-xs font-semibold text-slate-700">Musinsa</span>
                 </div>
-                <div class="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-full shadow-xs">
+                <div class="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-full shadow-sm">
                     <img src="zigzag.png" alt="Zigzag" class="w-5 h-5 rounded-full object-cover" onerror="this.style.display='none'">
                     <span class="text-xs font-semibold text-slate-700">Zigzag</span>
                 </div>
             </div>
 
-            <p class="text-xs text-pink-500 font-medium mt-3">⚡ 50% Advance via bKash/Nagad required | Local delivery added upon arrival</p>
-            
+            <p class="text-xs text-pink-500 font-medium mt-3">&#9889; 50% Advance via bKash/Nagad required | Local delivery added upon arrival</p>
+
             <!-- Quick Social Links -->
             <div class="flex justify-center gap-3 mt-4">
-                <a href="https://www.facebook.com/share/19hWNvVvA3/?mibextid=wwXIfr" target="_blank" class="bg-blue-600 text-white px-3 py-1.5 rounded-lg text-xs font-medium hover:bg-blue-700 transition flex items-center gap-1">
+                <a href="https://www.facebook.com/share/19hWNvVvA3/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-3 py-1.5 rounded-lg text-xs font-medium hover:bg-blue-700 transition flex items-center gap-1">
                     Facebook Page
                 </a>
-                <a href="https://wa.me/message/4QK5LRQYL54RK1" target="_blank" class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-xs font-medium hover:bg-green-700 transition flex items-center gap-1">
+                <a href="https://wa.me/message/4QK5LRQYL54RK1" target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-xs font-medium hover:bg-green-700 transition flex items-center gap-1">
                     WhatsApp Chat
                 </a>
             </div>
@@ -48,23 +48,23 @@
 
         <!-- Calculator Card -->
         <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-8">
-            <label class="block text-sm font-medium text-slate-700 mb-1">Paste Product Link</label>
+            <label for="urlInput" class="block text-sm font-medium text-slate-700 mb-1">Paste Product Link</label>
             <p class="text-xs text-slate-400 mb-2">Please check all fields. If incorrect, please type manually below.</p>
             <div class="flex gap-2 mb-4">
                 <input type="text" id="urlInput" placeholder="Paste product link here..." class="flex-1 px-4 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-pink-500">
-                <button onclick="processLink()" class="bg-pink-600 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-pink-700 transition">Auto-Detect</button>
+                <button type="button" onclick="processLink()" class="bg-pink-600 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-pink-700 transition">Auto-Detect</button>
             </div>
 
             <!-- Manual Inputs & Exchange Rate -->
-            <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-slate-100">
                 <div>
-                    <label class="block text-xs font-medium text-slate-500 mb-1">Store / Platform</label>
+                    <label for="platformSelect" class="block text-xs font-medium text-slate-500 mb-1">Store / Platform</label>
                     <select id="platformSelect" onchange="togglePlatformFields()" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white">
                         <option value="OLIVE_YOUNG_GLOBAL">Olive Young Global (USD $)</option>
-                        <option value="OLIVE_YOUNG_KR">Olive Young KR (KRW ₩)</option>
+                        <option value="OLIVE_YOUNG_KR">Olive Young KR (KRW &#8361;)</option>
                         <option value="MUSINSA_GLOBAL">Musinsa Global (USD $)</option>
-                        <option value="MUSINSA_KR">Musinsa KR (KRW ₩)</option>
-                        <option value="ZIGZAG">Zigzag (KRW ₩)</option>
+                        <option value="MUSINSA_KR">Musinsa KR (KRW &#8361;)</option>
+                        <option value="ZIGZAG">Zigzag (KRW &#8361;)</option>
                     </select>
                 </div>
 
@@ -79,22 +79,22 @@
                     </div>
                 </div>
             </div>
-            
-            <div class="grid grid-cols-2 gap-4 mt-4">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                 <div>
-                    <label class="block text-xs font-medium text-slate-500 mb-1">Estimated Volume (mL) / Weight (g)</label>
+                    <label for="volumeInput" class="block text-xs font-medium text-slate-500 mb-1">Estimated Volume (mL) / Weight (g)</label>
                     <input type="number" id="volumeInput" value="100" oninput="calculatePrice()" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm">
                 </div>
 
                 <!-- KRW Exchange Rate -->
                 <div id="krwRateContainer">
-                    <label class="block text-xs font-medium text-slate-500 mb-1">Exchange Rate (KRW to BDT)</label>
+                    <label for="exchangeRateInput" class="block text-xs font-medium text-slate-500 mb-1">Exchange Rate (KRW to BDT)</label>
                     <input type="number" id="exchangeRateInput" value="0.090" step="0.001" oninput="calculatePrice()" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium bg-slate-50">
                 </div>
 
                 <!-- USD Exchange Rate -->
                 <div id="usdRateContainer" class="hidden">
-                    <label class="block text-xs font-medium text-slate-500 mb-1">Exchange Rate (USD to BDT)</label>
+                    <label for="usdExchangeRateInput" class="block text-xs font-medium text-slate-500 mb-1">Exchange Rate (USD to BDT)</label>
                     <input type="number" id="usdExchangeRateInput" value="120.0" step="0.1" oninput="calculatePrice()" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium bg-slate-50">
                 </div>
             </div>
@@ -118,7 +118,7 @@
                         <span id="resFreight">0 BDT</span>
                     </div>
                     <div class="flex justify-between">
-                        <span class="text-slate-600">Service Margin:</span>
+                        <span class="text-slate-600">Service Margin (12%):</span>
                         <span id="resMargin">0 BDT</span>
                     </div>
                     <div class="pt-3 border-t border-slate-200 flex justify-between text-base font-bold text-pink-600">
@@ -130,7 +130,7 @@
 
             <!-- Instructions & Payment Notice -->
             <div class="p-4 bg-pink-50 rounded-xl border border-pink-100 text-xs text-slate-700 space-y-2">
-                <p class="font-semibold text-pink-700">📌 Order & Payment Instructions:</p>
+                <p class="font-semibold text-pink-700">&#128204; Order &amp; Payment Instructions:</p>
                 <p>1. Send <b>50% Advance</b> via bKash / Nagad to confirm your order.</p>
                 <p class="text-pink-600 font-bold">bKash Send Money / Nagad Numbers: 01929063737, 01781571781</p>
                 <p>2. Fill out your details below along with your Transaction ID (TrxID) to submit your order instantly.</p>
@@ -141,38 +141,38 @@
                 <h3 class="text-sm font-semibold text-slate-900 mb-3">Submit Your Pre-Order Details</h3>
                 <div class="space-y-3 text-sm">
                     <div>
-                        <label class="block text-xs font-medium text-slate-600 mb-1">Your Full Name</label>
+                        <label for="custName" class="block text-xs font-medium text-slate-600 mb-1">Your Full Name</label>
                         <input type="text" id="custName" placeholder="e.g., Nusrat Jahan" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm">
                     </div>
                     <div>
-                        <label class="block text-xs font-medium text-slate-600 mb-1">Mobile Number (BD)</label>
+                        <label for="custPhone" class="block text-xs font-medium text-slate-600 mb-1">Mobile Number (BD)</label>
                         <input type="text" id="custPhone" placeholder="017xxxxxxxx" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm">
                     </div>
                     <div>
-                        <label class="block text-xs font-medium text-slate-600 mb-1">Delivery Address (BD)</label>
+                        <label for="custAddress" class="block text-xs font-medium text-slate-600 mb-1">Delivery Address (BD)</label>
                         <textarea id="custAddress" rows="2" placeholder="House, Road, Area, District" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm"></textarea>
                     </div>
-                    <div class="grid grid-cols-2 gap-3">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div>
-                            <label class="block text-xs font-medium text-slate-600 mb-1">Payment Method</label>
+                            <label for="payMethod" class="block text-xs font-medium text-slate-600 mb-1">Payment Method</label>
                             <select id="payMethod" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white">
                                 <option value="bKash">bKash</option>
                                 <option value="Nagad">Nagad</option>
                             </select>
                         </div>
                         <div>
-                            <label class="block text-xs font-medium text-slate-600 mb-1">Transaction ID (TrxID)</label>
+                            <label for="trxId" class="block text-xs font-medium text-slate-600 mb-1">Transaction ID (TrxID)</label>
                             <input type="text" id="trxId" placeholder="e.g., 9N74ABC..." class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm">
                         </div>
                     </div>
-                    
+
                     <!-- Action Buttons -->
                     <div class="space-y-2 pt-2">
-                        <button onclick="submitOrder()" class="w-full bg-green-600 text-white py-3 rounded-lg text-sm font-bold hover:bg-green-700 transition flex items-center justify-center gap-2">
-                            📱 1. Send Order via WhatsApp
+                        <button type="button" onclick="submitOrder()" class="w-full bg-green-600 text-white py-3 rounded-lg text-sm font-bold hover:bg-green-700 transition flex items-center justify-center gap-2">
+                            &#128241; 1. Send Order via WhatsApp
                         </button>
-                        <button onclick="copyOrderText()" class="w-full bg-slate-800 text-white py-2.5 rounded-lg text-xs font-medium hover:bg-slate-700 transition">
-                            📋 Or Copy Order Text (If WhatsApp doesn't open)
+                        <button type="button" onclick="copyOrderText()" class="w-full bg-slate-800 text-white py-2.5 rounded-lg text-xs font-medium hover:bg-slate-700 transition">
+                            &#128203; Or Copy Order Text (If WhatsApp doesn't open)
                         </button>
                     </div>
                 </div>
@@ -189,9 +189,9 @@
     </div>
 
     <script>
-        window.onload = function() {
+        window.addEventListener('DOMContentLoaded', function() {
             togglePlatformFields();
-        };
+        });
 
         function togglePlatformFields() {
             const platform = document.getElementById('platformSelect').value;
@@ -202,7 +202,7 @@
             document.getElementById('krwRateContainer').classList.toggle('hidden', isUsd);
             document.getElementById('usdRateContainer').classList.toggle('hidden', !isUsd);
 
-            document.getElementById('priceInputLabel').innerText = isUsd ? 'Product Price (USD $)' : 'Product Price (KRW ₩)';
+            document.getElementById('priceInputLabel').innerText = isUsd ? 'Product Price (USD $)' : 'Product Price (KRW \u20A9)';
             document.getElementById('resBaseLabel').innerText = isUsd ? 'Product Base Price (USD):' : 'Product Base Price (KRW):';
 
             calculatePrice();
@@ -243,7 +243,7 @@
                     if (data.title) {
                         const match = data.title.match(/(\d+)\s*(ml|g|gm|L)\b/i);
                         if (match) {
-                            let val = parseInt(match[1]);
+                            let val = parseInt(match[1], 10);
                             const unit = match[2].toLowerCase();
                             if (unit === 'l') val = val * 1000;
                             document.getElementById('volumeInput').value = val;
@@ -251,7 +251,7 @@
                     }
 
                     calculatePrice();
-                    alert(`Auto-detected successfully! Please check all fields. If incorrect, please type manually.`);
+                    alert('Auto-detected successfully! Please check all fields. If incorrect, please type manually.');
                 } else {
                     alert('Please check all fields. If incorrect, please type manually.');
                 }
@@ -292,7 +292,7 @@
             }
 
             const freightBDT = Math.ceil((weightKg * AIR_FREIGHT_PER_KG_KRW) * KRW_TO_BDT_RATE);
-            const marginBDT = Math.ceil(baseBDT * 0.10);
+            const marginBDT = Math.ceil(baseBDT * 0.12);
             const totalBDT = Math.ceil(baseBDT + freightBDT + marginBDT);
 
             document.getElementById('resPlatform').innerText = platform.replace(/_/g, ' ');
@@ -327,7 +327,7 @@
             }
 
             const text = encodeURIComponent(getOrderText());
-            window.open(`https://wa.me/message/4QK5LRQYL54RK1?text=${text}`, '_blank');
+            window.open(`https://wa.me/message/4QK5LRQYL54RK1?text=${text}`, '_blank', 'noopener,noreferrer');
         }
 
         function copyOrderText() {
@@ -342,11 +342,15 @@
             }
 
             const text = getOrderText();
-            navigator.clipboard.writeText(text).then(() => {
-                alert('Order details copied! Now paste it into your WhatsApp chat with us.');
-            }).catch(err => {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => {
+                    alert('Order details copied! Now paste it into your WhatsApp chat with us.');
+                }).catch(() => {
+                    alert('Could not copy text automatically. Please select and copy manually.');
+                });
+            } else {
                 alert('Could not copy text automatically. Please select and copy manually.');
-            });
+            }
         }
     </script>
 </body>
